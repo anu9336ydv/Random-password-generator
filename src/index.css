@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: rgb(42, 42, 88);
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+}
+
+.passwordBox {
+  width: 350px;
+  height: auto;
+  padding: 20px;
+  background-color: blueviolet;
+  border-radius: 10px;
+  color: white;
+}
+
+.passwordBox h2 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.passwordBoxIn {
+  display: flex;
+  margin-bottom: 15px;
+}
+
+.passwordBoxIn input {
+  flex-basis: 80%;
+  padding: 8px;
+  border: none;
+  outline: none;
+  border-radius: 5px 0 0 5px;
+  background-color: white;   /* ✅ makes input visible */
+  color: black;              /* ✅ text color */
+  font-size: 14px;
+}
+
+.passwordBoxIn button {
+  flex-basis: 20%;
+  padding: 8px 0;
+  border: none;
+  outline: none;
+  background-color: #3b3b6d;
+  color: white;
+  cursor: pointer;
+  border-radius: 0 5px 5px 0;
+  font-weight: bold;
+}
+
+.passwordBoxIn button:hover {
+  background-color: #2a2a50;
+}
+
+.passLength {
+  padding: 10px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.passLength label {
+  flex-basis: 80%;
+}
+
+.passLength input[type="number"] {
+  width: 60px;
+  padding: 5px;
+  border: none;
+  outline: none;
+  border-radius: 5px;
+  text-align: center;
+  background-color: white;  /* ✅ visible */
+  color: black;
+}
+
+.passLength input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  border: none;
+  outline: none;
+  background-color: #3b3b6d;
+  color: white;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  font-size: 15px;
+}
+
+button:hover {
+  background-color: #2a2a50;
+}
